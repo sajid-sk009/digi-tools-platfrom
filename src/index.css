@@ -1,0 +1,16 @@
+@import "tailwindcss";
+@plugin "daisyui";
+@plugin "daisyui/theme" {
+  name: "myTheme";
+  default: true;
+  --color-base-100: "#fff";
+  --color-primary: "#011284";
+  --color-secondary: "#00368C";
+  --color-accent: "#FF8847";
+  --color-neutral: "#000000";
+  --color-info: "#589AF0";
+  --color-success: "#0ABD6A";
+  --color-warning: "#FFB84D";
+  --color-error: "#ED2857";
+}
+
